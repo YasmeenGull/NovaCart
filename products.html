@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - ShopHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <h1><a href="index.html">ShopHub</a></h1>
+                    </div>
+                    <nav class="nav-main">
+                        <ul class="nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="products.html" class="active">Products</a></li>
+                            <li><a href="categories.html">Categories</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <div class="header-right">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search products..." name="search" class="search-input">
+                            <button type="submit" class="search-btn">Search</button>
+                        </div>
+                        <div class="header-icons">
+                            <a href="cart.html" class="cart-icon">
+                                <span class="icon">🛒</span>
+                                <span class="cart-count">0</span>
+                            </a>
+                            <a href="login.html" class="login-link">Login</a>
+                            <a href="register.html" class="register-link">Register</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>All Products</h1>
+                <p>Explore our wide range of high-quality products</p>
+            </div>
+        </section>
+
+        <section class="products-page">
+            <div class="container">
+                <aside class="sidebar">
+                    <div class="filter-section">
+                        <h3>Filters</h3>
+                        
+                        <div class="filter-group">
+                            <h4>Category</h4>
+                            <label><input type="checkbox" name="category" value="electronics"> Electronics</label>
+                            <label><input type="checkbox" name="category" value="fashion"> Fashion</label>
+                            <label><input type="checkbox" name="category" value="beauty"> Beauty</label>
+                            <label><input type="checkbox" name="category" value="home"> Home & Living</label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Price Range</h4>
+                            <label><input type="checkbox" name="price" value="0-50"> Under $50</label>
+                            <label><input type="checkbox" name="price" value="50-100"> $50 - $100</label>
+                            <label><input type="checkbox" name="price" value="100-500"> $100 - $500</label>
+                            <label><input type="checkbox" name="price" value="500+"> Over $500</label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Rating</h4>
+                            <label><input type="checkbox" name="rating" value="5"> ⭐⭐⭐⭐⭐ (5 Stars)</label>
+                            <label><input type="checkbox" name="rating" value="4"> ⭐⭐⭐⭐ (4+ Stars)</label>
+                            <label><input type="checkbox" name="rating" value="3"> ⭐⭐⭐ (3+ Stars)</label>
+                        </div>
+                    </div>
+                </aside>
+
+                <div class="products-main">
+                    <div class="products-header">
+                        <div class="sort-bar">
+                            <label for="sort">Sort by: </label>
+                            <select id="sort" name="sort_by" class="sort-select">
+                                <option value="latest">Latest</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Best Rated</option>
+                                <option value="popular">Most Popular</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="products-grid">
+                        <!-- Product 1 -->
+                        <article class="product-card" data-product-id="P001">
+                            <div class="product-image">
+                                <img src="images/products/product-1.jpg" alt="Wireless Headphones">
+                                <span class="discount-badge">-20%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Wireless Headphones</h3>
+                                <p class="product-desc">Premium audio experience with noise cancellation</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(142 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$79.99</span>
+                                    <span class="old-price">$99.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P001" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P001">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 2 -->
+                        <article class="product-card" data-product-id="P002">
+                            <div class="product-image">
+                                <img src="images/products/product-2.jpg" alt="Smartphone">
+                                <span class="discount-badge">-15%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Latest Smartphone</h3>
+                                <p class="product-desc">High-performance mobile device with advanced features</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(89 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$399.99</span>
+                                    <span class="old-price">$449.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P002" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P002">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 3 -->
+                        <article class="product-card" data-product-id="P003">
+                            <div class="product-image">
+                                <img src="images/products/product-3.jpg" alt="Laptop">
+                                <span class="discount-badge">-10%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Pro Laptop</h3>
+                                <p class="product-desc">Powerful laptop for work and entertainment</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(67 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$899.99</span>
+                                    <span class="old-price">$999.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P003" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P003">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 4 -->
+                        <article class="product-card" data-product-id="P004">
+                            <div class="product-image">
+                                <img src="images/products/product-4.jpg" alt="Smart Watch">
+                                <span class="discount-badge">-25%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Smart Watch</h3>
+                                <p class="product-desc">Stay connected with wearable technology</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(215 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$149.99</span>
+                                    <span class="old-price">$199.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P004" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P004">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 5 -->
+                        <article class="product-card" data-product-id="P005">
+                            <div class="product-image">
+                                <img src="images/products/product-5.jpg" alt="Tablet">
+                                <span class="badge-new">New</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Premium Tablet</h3>
+                                <p class="product-desc">Perfect for reading, browsing, and entertainment</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(45 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$299.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P005" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P005">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 6 -->
+                        <article class="product-card" data-product-id="P006">
+                            <div class="product-image">
+                                <img src="images/products/product-6.jpg" alt="Camera">
+                                <span class="badge-new">New</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Digital Camera</h3>
+                                <p class="product-desc">Capture your moments with professional quality</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(78 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$549.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P006" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P006">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 7 -->
+                        <article class="product-card" data-product-id="P007">
+                            <div class="product-image">
+                                <img src="images/products/product-7.jpg" alt="Speakers">
+                                <span class="discount-badge">-30%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Bluetooth Speakers</h3>
+                                <p class="product-desc">Portable speakers with powerful bass</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(123 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$69.99</span>
+                                    <span class="old-price">$99.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P007" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P007">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 8 -->
+                        <article class="product-card" data-product-id="P008">
+                            <div class="product-image">
+                                <img src="images/products/product-8.jpg" alt="Monitor">
+                                <span class="discount-badge">-12%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>4K Monitor</h3>
+                                <p class="product-desc">Ultra HD display for gaming and design</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(91 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$349.99</span>
+                                    <span class="old-price">$399.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P008" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P008">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 9 -->
+                        <article class="product-card" data-product-id="P009">
+                            <div class="product-image">
+                                <img src="images/products/product-9.jpg" alt="Keyboard">
+                                <span class="discount-badge">-18%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Mechanical Keyboard</h3>
+                                <p class="product-desc">Professional gaming and typing keyboard</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(156 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$119.99</span>
+                                    <span class="old-price">$149.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P009" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P009">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 10 -->
+                        <article class="product-card" data-product-id="P010">
+                            <div class="product-image">
+                                <img src="images/products/product-10.jpg" alt="Mouse">
+                                <span class="discount-badge">-22%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Wireless Mouse</h3>
+                                <p class="product-desc">Ergonomic wireless mouse with precision</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(98 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$29.99</span>
+                                    <span class="old-price">$49.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P010" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P010">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 11 -->
+                        <article class="product-card" data-product-id="P011">
+                            <div class="product-image">
+                                <img src="images/products/product-11.jpg" alt="USB Hub">
+                            </div>
+                            <div class="product-info">
+                                <h3>USB Hub 7-Port</h3>
+                                <p class="product-desc">Expand your USB ports with fast transfer</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(62 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$39.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P011" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P011">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Product 12 -->
+                        <article class="product-card" data-product-id="P012">
+                            <div class="product-image">
+                                <img src="images/products/product-12.jpg" alt="Phone Case">
+                                <span class="discount-badge">-35%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Premium Phone Case</h3>
+                                <p class="product-desc">Protect your phone in style</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(203 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$19.99</span>
+                                    <span class="old-price">$34.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P012" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P012">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <a href="#" class="page-link active">1</a>
+                        <a href="#" class="page-link">2</a>
+                        <a href="#" class="page-link">3</a>
+                        <a href="#" class="page-link">Next</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About ShopHub</h4>
+                    <p>Your trusted online marketplace for quality products at great prices.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories.html#electronics">Electronics</a></li>
+                        <li><a href="categories.html#fashion">Fashion</a></li>
+                        <li><a href="categories.html#beauty">Beauty</a></li>
+                        <li><a href="categories.html#home">Home & Living</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
