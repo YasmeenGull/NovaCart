@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - ShopHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <h1><a href="index.html">ShopHub</a></h1>
+                    </div>
+                    <nav class="nav-main">
+                        <ul class="nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="categories.html">Categories</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <div class="header-right">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search products..." name="search" class="search-input">
+                            <button type="submit" class="search-btn">Search</button>
+                        </div>
+                        <div class="header-icons">
+                            <a href="cart.html" class="cart-icon">
+                                <span class="icon">🛒</span>
+                                <span class="cart-count">0</span>
+                            </a>
+                            <a href="login.html" class="login-link">Login</a>
+                            <a href="register.html" class="register-link active">Register</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Registration Page Container -->
+        <section class="auth-section">
+            <div class="auth-container">
+                <div class="auth-form-wrapper">
+                    <div class="auth-header">
+                        <h1>Create Account</h1>
+                        <p>Join ShopHub and start shopping</p>
+                    </div>
+
+                    <!-- Registration Form -->
+                    <form class="auth-form" name="register_form" method="POST" action="#">
+                        <div class="form-group">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="At least 8 characters" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirm_password">Confirm Password</label>
+                            <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm your password" required>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <label>
+                                <input type="checkbox" name="terms_agree" required>
+                                I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a>
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <label>
+                                <input type="checkbox" name="newsletter">
+                                Subscribe to our newsletter for exclusive offers
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large" name="register_btn">Create Account</button>
+                    </form>
+
+                    <!-- Social Registration Options -->
+                    <div class="social-login">
+                        <p class="divider-text">Or sign up with</p>
+                        <div class="social-buttons">
+                            <button class="social-btn facebook-btn" name="google_signup">Google</button>
+                            <button class="social-btn facebook-btn" name="facebook_signup">Facebook</button>
+                        </div>
+                    </div>
+
+                    <!-- Login Link -->
+                    <div class="auth-footer">
+                        <p class="signup-link">
+                            Already have an account? <a href="login.html">Sign in here</a>
+                        </p>
+                    </div>
+
+                    <!-- Info Box -->
+                    <div class="auth-info">
+                        <p>✓ Quick registration process</p>
+                        <p>✓ Secure account protection</p>
+                        <p>✓ Exclusive member benefits</p>
+                    </div>
+                </div>
+
+                <!-- Right Side Image/Branding -->
+                <div class="auth-image">
+                    <div class="auth-image-content">
+                        <h2>Join Our Community</h2>
+                        <p>Get access to exclusive deals, faster checkout, and personalized recommendations.</p>
+                        <div class="auth-benefits">
+                            <div class="benefit">
+                                <span class="benefit-icon">⭐</span>
+                                <span>Exclusive Rewards</span>
+                            </div>
+                            <div class="benefit">
+                                <span class="benefit-icon">🚀</span>
+                                <span>Faster Checkout</span>
+                            </div>
+                            <div class="benefit">
+                                <span class="benefit-icon">📱</span>
+                                <span>Track Orders</span>
+                            </div>
+                            <div class="benefit">
+                                <span class="benefit-icon">🎉</span>
+                                <span>Special Offers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About ShopHub</h4>
+                    <p>Your trusted online marketplace for quality products at great prices.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories.html#electronics">Electronics</a></li>
+                        <li><a href="categories.html#fashion">Fashion</a></li>
+                        <li><a href="categories.html#beauty">Beauty</a></li>
+                        <li><a href="categories.html#home">Home & Living</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
