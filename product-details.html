@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - ShopHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <h1><a href="index.html">ShopHub</a></h1>
+                    </div>
+                    <nav class="nav-main">
+                        <ul class="nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="categories.html">Categories</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <div class="header-right">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search products..." name="search" class="search-input">
+                            <button type="submit" class="search-btn">Search</button>
+                        </div>
+                        <div class="header-icons">
+                            <a href="cart.html" class="cart-icon">
+                                <span class="icon">🛒</span>
+                                <span class="cart-count">0</span>
+                            </a>
+                            <a href="login.html" class="login-link">Login</a>
+                            <a href="register.html" class="register-link">Register</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Breadcrumb -->
+        <section class="breadcrumb">
+            <div class="container">
+                <a href="index.html">Home</a> / <a href="products.html">Products</a> / <span>Product Details</span>
+            </div>
+        </section>
+
+        <!-- Product Details Section -->
+        <section class="product-details">
+            <div class="container">
+                <div class="product-details-content">
+                    <!-- Product Image Gallery -->
+                    <aside class="product-gallery">
+                        <div class="main-image">
+                            <img src="images/products/product-1.jpg" alt="Wireless Headphones" id="main-image">
+                        </div>
+                        <div class="thumbnail-images">
+                            <img src="images/products/product-1.jpg" alt="Wireless Headphones front view" class="thumbnail" data-full="images/products/product-1.jpg">
+                            <img src="images/products/product-1-alt.jpg" alt="Wireless Headphones side view" class="thumbnail" data-full="images/products/product-1-alt.jpg">
+                            <img src="images/products/product-1-alt2.jpg" alt="Wireless Headphones ear cup detail" class="thumbnail" data-full="images/products/product-1-alt2.jpg">
+                            <img src="images/products/product-1-alt3.jpg" alt="Wireless Headphones lifestyle view" class="thumbnail" data-full="images/products/product-1-alt3.jpg">
+                        </div>
+                    </aside>
+
+                    <!-- Product Information -->
+                    <article class="product-details-info">
+                        <div class="product-header">
+                            <h1>Wireless Headphones</h1>
+                            <div class="rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">(142 customer reviews)</span>
+                            </div>
+                        </div>
+
+                        <!-- Price Section -->
+                        <div class="price-section">
+                            <div class="price-display">
+                                <span class="current-price">$79.99</span>
+                                <span class="old-price">$99.99</span>
+                                <span class="discount-percent">-20%</span>
+                            </div>
+                            <p class="price-note">Limited time offer on this product!</p>
+                        </div>
+
+                        <!-- Product Description -->
+                        <div class="description-section">
+                            <h3>Product Description</h3>
+                            <p>Experience premium audio with our Wireless Headphones. Featuring advanced noise cancellation technology, these headphones provide crystal-clear sound quality for music, movies, and calls. Perfect for work, travel, or entertainment.</p>
+                            
+                            <h4>Key Features:</h4>
+                            <ul class="features-list">
+                                <li>Active Noise Cancellation (ANC)</li>
+                                <li>30-hour battery life</li>
+                                <li>Bluetooth 5.0 connectivity</li>
+                                <li>Premium sound quality</li>
+                                <li>Comfortable over-ear design</li>
+                                <li>Built-in microphone for calls</li>
+                                <li>Foldable design for portability</li>
+                            </ul>
+                        </div>
+
+                        <!-- Specifications -->
+                        <div class="specifications">
+                            <h3>Specifications</h3>
+                            <table class="specs-table">
+                                <tr>
+                                    <td><strong>Brand</strong></td>
+                                    <td>AudioPro</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Model</strong></td>
+                                    <td>WH-1000XM4</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Color</strong></td>
+                                    <td>Black, Silver, Blue</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Driver Size</strong></td>
+                                    <td>40mm</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Frequency Response</strong></td>
+                                    <td>4Hz - 40kHz</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Impedance</strong></td>
+                                    <td>16 ohms</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Battery Life</strong></td>
+                                    <td>Up to 30 hours</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Weight</strong></td>
+                                    <td>250 grams</td>
+                                </tr>
+                            </table>
+                        </div>
+
+                        <!-- Options Section -->
+                        <div class="options-section">
+                            <h3>Select Options</h3>
+                            
+                            <div class="option-group">
+                                <label for="color">Color:</label>
+                                <select id="color" name="color" class="option-select">
+                                    <option value="">Choose a color</option>
+                                    <option value="black">Black</option>
+                                    <option value="silver">Silver</option>
+                                    <option value="blue">Blue</option>
+                                </select>
+                            </div>
+
+                            <div class="option-group">
+                                <label for="quantity">Quantity:</label>
+                                <div class="quantity-selector">
+                                    <button type="button" class="qty-btn qty-decrease">-</button>
+                                    <input type="number" id="quantity" name="quantity" value="1" min="1" max="10" class="qty-input">
+                                    <button type="button" class="qty-btn qty-increase">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="product-actions-large">
+                            <button class="btn btn-primary" data-product-id="P001" name="add_to_cart">Add to Cart</button>
+                            <button class="btn btn-success" data-product-id="P001" name="buy_now">Buy Now</button>
+                        </div>
+
+                        <!-- Additional Info -->
+                        <div class="additional-info">
+                            <div class="info-row">
+                                <span class="info-label">🚚 Shipping:</span>
+                                <span class="info-value">Free shipping on orders over $50</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">🔒 Guarantee:</span>
+                                <span class="info-value">2-year manufacturer warranty</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">↩️ Returns:</span>
+                                <span class="info-value">30-day money-back guarantee</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Reviews Section -->
+                <section class="reviews-section">
+                    <h2>Customer Reviews</h2>
+                    
+                    <div class="reviews-container">
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>John Smith</h4>
+                                    <span class="review-date">Verified Purchase - 2 weeks ago</span>
+                                </div>
+                                <div class="review-rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                </div>
+                            </div>
+                            <h4 class="review-title">Excellent sound quality!</h4>
+                            <p class="review-text">These headphones exceeded my expectations. The noise cancellation is fantastic and the battery life is impressive. Highly recommended!</p>
+                            <div class="review-helpful">
+                                <button class="helpful-btn">👍 Helpful (23)</button>
+                                <button class="helpful-btn">👎 Not helpful (2)</button>
+                            </div>
+                        </article>
+
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <span class="review-date">Verified Purchase - 1 month ago</span>
+                                </div>
+                                <div class="review-rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                </div>
+                            </div>
+                            <h4 class="review-title">Good quality, minor comfort issue</h4>
+                            <p class="review-text">Great sound and features. The only issue is that they can feel a bit tight after wearing for extended periods, but overall very satisfied.</p>
+                            <div class="review-helpful">
+                                <button class="helpful-btn">👍 Helpful (15)</button>
+                                <button class="helpful-btn">👎 Not helpful (1)</button>
+                            </div>
+                        </article>
+
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Michael Chen</h4>
+                                    <span class="review-date">Verified Purchase - 3 weeks ago</span>
+                                </div>
+                                <div class="review-rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                </div>
+                            </div>
+                            <h4 class="review-title">Perfect for travel</h4>
+                            <p class="review-text">Just used these on a long flight. The noise cancellation is a game changer and they're very comfortable. Best investment for travel!</p>
+                            <div class="review-helpful">
+                                <button class="helpful-btn">👍 Helpful (31)</button>
+                                <button class="helpful-btn">👎 Not helpful (0)</button>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Related Products -->
+                <section class="related-products">
+                    <h2>Related Products</h2>
+                    <div class="products-grid">
+                        <article class="product-card" data-product-id="P004">
+                            <div class="product-image">
+                                <img src="images/products/product-4.jpg" alt="Smart Watch">
+                                <span class="discount-badge">-25%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Smart Watch</h3>
+                                <p class="product-desc">Stay connected with wearable technology</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(215 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$149.99</span>
+                                    <span class="old-price">$199.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P004" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P004">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-product-id="P007">
+                            <div class="product-image">
+                                <img src="images/products/product-7.jpg" alt="Speakers">
+                                <span class="discount-badge">-30%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Bluetooth Speakers</h3>
+                                <p class="product-desc">Portable speakers with powerful bass</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(123 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$69.99</span>
+                                    <span class="old-price">$99.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P007" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P007">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-product-id="P012">
+                            <div class="product-image">
+                                <img src="images/products/product-12.jpg" alt="Phone Case">
+                                <span class="discount-badge">-35%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Premium Phone Case</h3>
+                                <p class="product-desc">Protect your phone in style</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(203 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$19.99</span>
+                                    <span class="old-price">$34.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P012" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P012">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-product-id="P009">
+                            <div class="product-image">
+                                <img src="images/products/product-9.jpg" alt="Keyboard">
+                                <span class="discount-badge">-18%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3>Mechanical Keyboard</h3>
+                                <p class="product-desc">Professional gaming and typing keyboard</p>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">(156 reviews)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$119.99</span>
+                                    <span class="old-price">$149.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <a href="product-details.html?id=P009" class="btn btn-secondary">View Details</a>
+                                    <button class="btn btn-add-cart" data-product-id="P009">Add to Cart</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About ShopHub</h4>
+                    <p>Your trusted online marketplace for quality products at great prices.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories.html#electronics">Electronics</a></li>
+                        <li><a href="categories.html#fashion">Fashion</a></li>
+                        <li><a href="categories.html#beauty">Beauty</a></li>
+                        <li><a href="categories.html#home">Home & Living</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
