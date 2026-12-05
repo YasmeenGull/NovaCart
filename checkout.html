@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - ShopHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <h1><a href="index.html">ShopHub</a></h1>
+                    </div>
+                    <nav class="nav-main">
+                        <ul class="nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="categories.html">Categories</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <div class="header-right">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search products..." name="search" class="search-input">
+                            <button type="submit" class="search-btn">Search</button>
+                        </div>
+                        <div class="header-icons">
+                            <a href="cart.html" class="cart-icon">
+                                <span class="icon">🛒</span>
+                                <span class="cart-count">0</span>
+                            </a>
+                            <a href="login.html" class="login-link">Login</a>
+                            <a href="register.html" class="register-link">Register</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Checkout</h1>
+            </div>
+        </section>
+
+        <!-- Checkout Content -->
+        <section class="checkout-section">
+            <div class="container">
+                <!-- Progress Indicator -->
+                <div class="checkout-progress">
+                    <div class="progress-step active">
+                        <span class="step-number">1</span>
+                        <span class="step-label">Shipping</span>
+                    </div>
+                    <div class="progress-step">
+                        <span class="step-number">2</span>
+                        <span class="step-label">Payment</span>
+                    </div>
+                    <div class="progress-step">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Review</span>
+                    </div>
+                </div>
+
+                <div class="checkout-layout">
+                    <!-- Checkout Form -->
+                    <div class="checkout-form">
+                        <!-- Shipping Information -->
+                        <form class="checkout-form-element" name="checkout_form" method="POST" action="#">
+                            <fieldset>
+                                <legend>Shipping Address</legend>
+                                
+                                <div class="form-group">
+                                    <label for="fullname">Full Name *</label>
+                                    <input type="text" id="fullname" name="fullname" required>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="email">Email *</label>
+                                        <input type="email" id="email" name="email" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number *</label>
+                                        <input type="tel" id="phone" name="phone" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="address">Street Address *</label>
+                                    <input type="text" id="address" name="address" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="apt">Apartment/Suite (Optional)</label>
+                                    <input type="text" id="apt" name="apt">
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="city">City *</label>
+                                        <input type="text" id="city" name="city" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="province">Province/State *</label>
+                                        <input type="text" id="province" name="province" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="postal">Postal Code *</label>
+                                        <input type="text" id="postal" name="postal" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="country">Country *</label>
+                                        <input type="text" id="country" name="country" value="United States" required>
+                                    </div>
+                                </div>
+                            </fieldset>
+
+                            <!-- Shipping Method -->
+                            <fieldset>
+                                <legend>Shipping Method</legend>
+                                
+                                <div class="shipping-options">
+                                    <label class="shipping-option">
+                                        <input type="radio" name="shipping_method" value="standard" checked>
+                                        <span class="option-text">
+                                            <span class="method-name">Standard Shipping</span>
+                                            <span class="method-details">5-7 business days - $9.99</span>
+                                        </span>
+                                    </label>
+                                    <label class="shipping-option">
+                                        <input type="radio" name="shipping_method" value="express">
+                                        <span class="option-text">
+                                            <span class="method-name">Express Shipping</span>
+                                            <span class="method-details">2-3 business days - $19.99</span>
+                                        </span>
+                                    </label>
+                                    <label class="shipping-option">
+                                        <input type="radio" name="shipping_method" value="overnight">
+                                        <span class="option-text">
+                                            <span class="method-name">Overnight Shipping</span>
+                                            <span class="method-details">Next business day - $49.99</span>
+                                        </span>
+                                    </label>
+                                </div>
+                            </fieldset>
+
+                            <!-- Payment Information -->
+                            <fieldset>
+                                <legend>Payment Method</legend>
+                                
+                                <div class="payment-options">
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment_method" value="card" checked>
+                                        <span class="option-text">💳 Credit Card</span>
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment_method" value="paypal">
+                                        <span class="option-text">🅿️ PayPal</span>
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment_method" value="bank">
+                                        <span class="option-text">🏦 Bank Transfer</span>
+                                    </label>
+                                </div>
+                            </fieldset>
+
+                            <!-- Card Details (shown for credit card selection) -->
+                            <fieldset id="card-details">
+                                <legend>Card Information</legend>
+                                
+                                <div class="form-group">
+                                    <label for="cardname">Cardholder Name *</label>
+                                    <input type="text" id="cardname" name="cardname">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="cardnumber">Card Number *</label>
+                                    <input type="text" id="cardnumber" name="cardnumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="expiry">Expiry Date *</label>
+                                        <input type="text" id="expiry" name="expiry" placeholder="MM/YY" maxlength="5">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cvv">CVV *</label>
+                                        <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="3">
+                                    </div>
+                                </div>
+                            </fieldset>
+
+                            <!-- Billing Address Same as Shipping -->
+                            <div class="form-group checkbox">
+                                <label>
+                                    <input type="checkbox" name="same_address" checked>
+                                    Billing address same as shipping address
+                                </label>
+                            </div>
+
+                            <!-- Order Notes -->
+                            <fieldset>
+                                <legend>Order Notes (Optional)</legend>
+                                <textarea name="order_notes" rows="4" placeholder="Add any special requests or instructions..."></textarea>
+                            </fieldset>
+
+                            <!-- Terms and Conditions -->
+                            <div class="form-group checkbox">
+                                <label>
+                                    <input type="checkbox" name="terms" required>
+                                    I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large" name="place_order">Place Order</button>
+                        </form>
+                    </div>
+
+                    <!-- Order Summary Sidebar -->
+                    <aside class="order-summary">
+                        <h3>Order Summary</h3>
+                        
+                        <div class="order-items">
+                            <div class="order-item">
+                                <div class="item-image">
+                                    <img src="images/products/product-1.jpg" alt="Wireless Headphones">
+                                </div>
+                                <div class="item-details">
+                                    <h4>Wireless Headphones</h4>
+                                    <p class="item-qty">Qty: 1</p>
+                                    <p class="item-price">$79.99</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="order-subtotal">$79.99</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span id="order-shipping">$9.99</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax (10%):</span>
+                            <span id="order-tax">$8.99</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span>Order Total:</span>
+                            <span id="order-total">$98.97</span>
+                        </div>
+
+                        <div class="order-guarantees">
+                            <p>✓ Secure checkout with SSL encryption</p>
+                            <p>✓ Your information is protected</p>
+                            <p>✓ Money-back guarantee</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About ShopHub</h4>
+                    <p>Your trusted online marketplace for quality products at great prices.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories.html#electronics">Electronics</a></li>
+                        <li><a href="categories.html#fashion">Fashion</a></li>
+                        <li><a href="categories.html#beauty">Beauty</a></li>
+                        <li><a href="categories.html#home">Home & Living</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
